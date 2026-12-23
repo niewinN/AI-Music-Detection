@@ -1,0 +1,13 @@
+# dane i pliki audio
+*.tar
+*.zip
+*.wav
+*.mp3
+*.flac
+*.mid
+# dane logowania
+kaggle.json
+.env
+# pliki tymczasowe
+.ipynb_checkpoints/
+__pycache__/
